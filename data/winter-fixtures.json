@@ -1,5 +1,5 @@
 {
-  "uploadedAt": "2026-11-28T10:55:54+00:00",
+  "uploadedAt": "2026-11-28T17:48:15+00:00",
   "rows": [
     {
       "date": "2026-10-03",
@@ -767,13 +767,13 @@
       "status": "Booked"
     },
     {
-      "date": "",
-      "day": "",
-      "time": "",
+      "date": "2027-01-10",
+      "day": "Sun",
+      "time": "10:30",
       "team": "Milford L3",
       "opponent": "Dorchester L1",
       "venue": "H",
-      "status": "Offer"
+      "status": "Booked"
     },
     {
       "date": "",
@@ -810,7 +810,7 @@
     {
       "month": "January",
       "originalPlanned": 15,
-      "count": 16,
+      "count": 17,
       "played": 0,
       "rescheduled": 0
     },
@@ -962,7 +962,7 @@
     ],
     "totalFixtures": "87",
     "totalFixturesRescheduled": "11",
-    "totalFixturesBooked": "58",
+    "totalFixturesBooked": "59",
     "totalFixturesPlayed": ""
   },
   "portalFeatures": "Added a new column in the 'Fixtures by Month' report to make it easier to see the number of rescheduled matches by month",
@@ -1002,7 +1002,7 @@
         "0",
         "0",
         "1",
-        "1",
+        "2",
         "1",
         "1"
       ],
@@ -1110,7 +1110,7 @@
         "14",
         "13",
         "13",
-        "16",
+        "17",
         "20",
         "9"
       ]
