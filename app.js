@@ -1029,7 +1029,7 @@ function renderFixturesByTeamMonth() {
 
   return `
     <div class="summary-item team-month-summary">
-      <strong>Matches by Fixtures by Month by Team</strong>
+      <strong>Matches by Month by Team</strong>
       <div class="team-month-note"><em>(Totals are Fixtures - Derby Matches count as 1)</em></div>
       <div class="team-month-table-wrap">
         <table class="team-month-table">
