@@ -943,7 +943,7 @@ function renderTeamProgressChart() {
 function renderMonthlyPlanned() {
   const winter = activeSeasonKey === "winter-2026-27";
   const rescheduledLine = winter
-    ? `<p class="fixtures-rescheduled">Total Fixtures Rescheduled ${escapeHtml(formatCompactNumber(state.reportSummary.totalFixturesRescheduled))}</p>`
+    ? `<p class="fixtures-rescheduled">Total Fixtures Rescheduled - ${escapeHtml(formatCompactNumber(state.reportSummary.totalFixturesRescheduled))}</p>`
     : "";
   if (!state.monthlyPlanned.length) {
     return `
@@ -1006,12 +1006,31 @@ function renderMonthlyPlanned() {
 function renderFixturesByTeamMonth() {
   const table = state.fixturesByTeamMonth || {};
   const headers = Array.isArray(table.headers) ? table.headers : [];
-  const rows = Array.isArray(table.rows) ? table.rows : [];
+  let rows = Array.isArray(table.rows) ? table.rows : [];
   if (!headers.length || !rows.length) return "";
+
+  // Winter totals count fixture records, not team appearances: a derby is one fixture.
+  if (activeSeasonKey === "winter-2026-27") {
+    const months = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"];
+    const seasonStart = activeSeason().start;
+    const seasonEnd = activeSeason().end;
+    rows = rows.map((row) => normaliseKey(row[0]) === "total"
+      ? [row[0], ...headers.slice(1).map((header, index) => {
+          const month = months.indexOf(normaliseKey(header).slice(0, 3)) + 1;
+          if (!month) return row[index + 1];
+          return String(state.rows.filter((fixture) =>
+            /^\d{4}-\d{2}-\d{2}$/.test(fixture.date || "") &&
+            fixture.date >= seasonStart && fixture.date <= seasonEnd &&
+            Number(fixture.date.slice(5, 7)) === month
+          ).length);
+        })]
+      : row);
+  }
 
   return `
     <div class="summary-item team-month-summary">
-      <strong>Fixtures by Month by Team</strong>
+      <strong>Matches by Fixtures by Month by Team</strong>
+      <div class="team-month-note"><em>(Totals are Fixtures - Derby Matches count as 1)</em></div>
       <div class="team-month-table-wrap">
         <table class="team-month-table">
           <thead>
