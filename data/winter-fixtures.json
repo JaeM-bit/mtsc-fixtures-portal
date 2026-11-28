@@ -1,5 +1,5 @@
 {
-  "uploadedAt": "2026-11-28T17:48:15+00:00",
+  "uploadedAt": "2026-11-28T17:53:06+00:00",
   "rows": [
     {
       "date": "2026-10-03",
@@ -416,6 +416,15 @@
       "status": "Booked"
     },
     {
+      "date": "2027-01-10",
+      "day": "Sun",
+      "time": "10:30",
+      "team": "Milford L3",
+      "opponent": "Dorchester L1",
+      "venue": "H",
+      "status": "Booked"
+    },
+    {
       "date": "2027-01-13",
       "day": "Wed",
       "time": "11:30",
@@ -763,15 +772,6 @@
       "time": "12:30",
       "team": "Milford MXD4",
       "opponent": "Hale Gardens MXD4",
-      "venue": "H",
-      "status": "Booked"
-    },
-    {
-      "date": "2027-01-10",
-      "day": "Sun",
-      "time": "10:30",
-      "team": "Milford L3",
-      "opponent": "Dorchester L1",
       "venue": "H",
       "status": "Booked"
     },
