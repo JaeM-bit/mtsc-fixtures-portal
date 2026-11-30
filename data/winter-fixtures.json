@@ -1,5 +1,5 @@
 {
-  "uploadedAt": "2026-11-30T09:44:27+00:00",
+  "uploadedAt": "2026-11-30T09:57:51+00:00",
   "rows": [
     {
       "date": "2026-10-03",
@@ -326,15 +326,6 @@
       "status": "Booked"
     },
     {
-      "date": "2027-01-10",
-      "day": "Sun",
-      "time": "10:00",
-      "team": "Lymington Tennis M1",
-      "opponent": "Milford M3",
-      "venue": "A",
-      "status": "Booked"
-    },
-    {
       "date": "2026-12-17",
       "day": "Thu",
       "time": "18:30",
@@ -395,6 +386,15 @@
       "team": "Milford M45",
       "opponent": "DL Ringwood M45",
       "venue": "H",
+      "status": "Booked"
+    },
+    {
+      "date": "2027-01-10",
+      "day": "Sun",
+      "time": "10:00",
+      "team": "Lymington Tennis M1",
+      "opponent": "Milford M3",
+      "venue": "A",
       "status": "Booked"
     },
     {
