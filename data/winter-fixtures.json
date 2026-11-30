@@ -1,5 +1,5 @@
 {
-  "uploadedAt": "2026-11-30T09:57:51+00:00",
+  "uploadedAt": "2026-11-30T10:09:07+00:00",
   "rows": [
     {
       "date": "2026-10-03",
@@ -798,7 +798,7 @@
       "originalPlanned": 18,
       "count": 13,
       "played": 13,
-      "rescheduled": 7
+      "rescheduled": 5
     },
     {
       "month": "December",
@@ -961,7 +961,7 @@
       }
     ],
     "totalFixtures": "87",
-    "totalFixturesRescheduled": "12",
+    "totalFixturesRescheduled": "10",
     "totalFixturesBooked": "59",
     "totalFixturesPlayed": ""
   },
