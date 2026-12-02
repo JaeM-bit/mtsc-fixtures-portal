@@ -1,5 +1,5 @@
 {
-  "uploadedAt": "2026-12-02T00:01:26+00:00",
+  "uploadedAt": "2026-12-02T10:29:57+00:00",
   "rows": [
     {
       "date": "2026-10-03",
@@ -243,15 +243,6 @@
       "opponent": "Dorchester M1",
       "venue": "H",
       "status": "Played"
-    },
-    {
-      "date": "2026-12-02",
-      "day": "Wed",
-      "time": "11:30",
-      "team": "Milford L60",
-      "opponent": "DL Poole L60",
-      "venue": "H",
-      "status": "Booked"
     },
     {
       "date": "2026-12-03",
@@ -779,6 +770,15 @@
       "date": "",
       "day": "",
       "time": "",
+      "team": "Milford L60",
+      "opponent": "DL Poole L60",
+      "venue": "H",
+      "status": "Offer"
+    },
+    {
+      "date": "",
+      "day": "",
+      "time": "",
       "team": "Winton L1",
       "opponent": "Milford L4",
       "venue": "A",
@@ -803,9 +803,9 @@
     {
       "month": "December",
       "originalPlanned": 13,
-      "count": 12,
+      "count": 11,
       "played": 0,
-      "rescheduled": 1
+      "rescheduled": 2
     },
     {
       "month": "January",
@@ -961,8 +961,8 @@
       }
     ],
     "totalFixtures": "87",
-    "totalFixturesRescheduled": "10",
-    "totalFixturesBooked": "59",
+    "totalFixturesRescheduled": "11",
+    "totalFixturesBooked": "58",
     "totalFixturesPlayed": ""
   },
   "portalFeatures": "Added a new column in the 'Fixtures by Month' report to make it easier to see the number of rescheduled matches by month",
@@ -1028,7 +1028,7 @@
         "L60",
         "1",
         "1",
-        "1",
+        "0",
         "1",
         "1",
         "0"
@@ -1109,7 +1109,7 @@
         "Total",
         "15",
         "13",
-        "12",
+        "11",
         "18",
         "20",
         "9"
