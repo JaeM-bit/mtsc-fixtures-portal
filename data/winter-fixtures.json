@@ -1,5 +1,5 @@
 {
-  "uploadedAt": "2026-12-01T12:52:47+00:00",
+  "uploadedAt": "2026-12-02T00:01:26+00:00",
   "rows": [
     {
       "date": "2026-10-03",
@@ -838,7 +838,7 @@
     0
   ],
   "reportSummary": {
-    "totalMatchesPlayed": "27",
+    "totalMatchesPlayed": "28",
     "totalWins": "16",
     "teamProgress": [
       {
@@ -893,8 +893,8 @@
       },
       {
         "team": "Milford M1",
-        "played": 3,
-        "remaining": 4
+        "played": 4,
+        "remaining": 3
       },
       {
         "team": "Milford M2",
@@ -940,13 +940,23 @@
         "percentValue": 0.42857142857142855
       },
       {
-        "team": "Milford M1",
-        "avgValue": 2.0,
-        "percentValue": 0.42857142857142855
-      },
-      {
         "team": "Milford L2",
         "avgValue": 1.75,
+        "percentValue": 0.5714285714285714
+      },
+      {
+        "team": "Milford L1",
+        "avgValue": 0.0,
+        "percentValue": 0.2857142857142857
+      },
+      {
+        "team": "Milford L4",
+        "avgValue": 0.0,
+        "percentValue": 0.3333333333333333
+      },
+      {
+        "team": "Milford M1",
+        "avgValue": 0.0,
         "percentValue": 0.5714285714285714
       }
     ],
