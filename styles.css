@@ -1264,7 +1264,7 @@ td {
 
 .winter-report .monthly-summary-head,
 .winter-report .monthly-row {
-  grid-template-columns: minmax(5rem, 1.2fr) minmax(3rem, 1fr) minmax(6.5rem, 1.4fr) repeat(2, minmax(3rem, 1fr));
+  grid-template-columns: minmax(5rem, 1.3fr) minmax(0, 1fr) minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, .7fr);
   gap: 6px;
 }
 
@@ -1274,8 +1274,9 @@ td {
 }
 
 .winter-report .monthly-summary-head span {
-  white-space: nowrap;
-  overflow-wrap: normal;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.2;
   font-size: 0.8rem;
 }
 
@@ -1417,5 +1418,5 @@ footer {
   .winter-report { grid-template-columns: minmax(0, 1fr); }
   .winter-report .monthly-summary { overflow-x: auto; }
   .winter-report .monthly-summary-head,
-  .winter-report .monthly-row { min-width: 410px; }
+  .winter-report .monthly-row { gap: 3px; }
 }

@@ -950,9 +950,9 @@ function renderMonthlyPlanned() {
       <div class="summary-item monthly-summary">
         <div class="monthly-summary-head">
           <strong>Fixtures by Month</strong>
-          <span>Originally Planned</span>
-          ${winter ? "<span>Rescheduled</span>" : ""}
-          <span>Currently Planned</span>
+          <span>Originally${winter ? "<br>" : " "}Planned</span>
+          ${winter ? "<span>Re<wbr>scheduled</span>" : ""}
+          <span>Currently${winter ? "<br>" : " "}Planned</span>
           <span>Played</span>
         </div>
         <p>No monthly totals found in the selected season's By Date monthly-summary cells.</p>
@@ -992,9 +992,9 @@ function renderMonthlyPlanned() {
     <div class="summary-item monthly-summary">
       <div class="monthly-summary-head">
         <strong>Fixtures by Month</strong>
-        <span>Originally Planned</span>
-        ${winter ? "<span>Rescheduled</span>" : ""}
-        <span>Currently Planned</span>
+        <span>Originally${winter ? "<br>" : " "}Planned</span>
+        ${winter ? "<span>Re<wbr>scheduled</span>" : ""}
+        <span>Currently${winter ? "<br>" : " "}Planned</span>
         <span>Played</span>
       </div>
       <div class="monthly-planned" aria-label="Fixtures by month">${items}</div>
