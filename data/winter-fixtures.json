@@ -1,5 +1,5 @@
 {
-  "uploadedAt": "2026-12-03T23:06:21+00:00",
+  "uploadedAt": "2026-12-04T09:39:52+00:00",
   "rows": [
     {
       "date": "2026-10-03",
@@ -949,7 +949,7 @@
     "totalFixturesBooked": "57",
     "totalFixturesPlayed": ""
   },
-  "portalFeatures": "Added a new column in the 'Fixtures by Month' report to make it easier to see the number of rescheduled matches by month",
+  "portalFeatures": "",
   "latestInfo": "",
   "fixturesByTeamMonth": {
     "title": "Fixtures by Month by Team",
