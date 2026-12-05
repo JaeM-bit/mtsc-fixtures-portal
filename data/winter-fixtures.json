@@ -1,5 +1,5 @@
 {
-  "uploadedAt": "2026-12-04T09:39:52+00:00",
+  "uploadedAt": "2026-12-05T19:14:35+00:00",
   "rows": [
     {
       "date": "2026-10-03",
@@ -269,7 +269,7 @@
       "team": "Milford L4",
       "opponent": "DL Poole L3",
       "venue": "H",
-      "status": "Booked"
+      "status": "Played"
     },
     {
       "date": "2026-12-06",
@@ -804,7 +804,7 @@
       "month": "December",
       "originalPlanned": 13,
       "count": 11,
-      "played": 1,
+      "played": 2,
       "rescheduled": 2
     },
     {
@@ -832,14 +832,14 @@
   "monthlyPlayed": [
     14,
     13,
-    1,
+    2,
     0,
     0,
     0
   ],
   "reportSummary": {
-    "totalMatchesPlayed": "29",
-    "totalWins": "17",
+    "totalMatchesPlayed": "30",
+    "totalWins": "18",
     "teamProgress": [
       {
         "team": "Milford L1",
@@ -858,8 +858,8 @@
       },
       {
         "team": "Milford L4",
-        "played": 2,
-        "remaining": 4
+        "played": 3,
+        "remaining": 3
       },
       {
         "team": "Milford L5",
@@ -939,14 +939,14 @@
         "percentValue": 0.2857142857142857
       },
       {
-        "team": "Milford L2",
-        "avgValue": 1.75,
-        "percentValue": 0.5714285714285714
+        "team": "Milford L4",
+        "avgValue": 2.0,
+        "percentValue": 0.5
       }
     ],
     "totalFixtures": "87",
     "totalFixturesRescheduled": "11",
-    "totalFixturesBooked": "57",
+    "totalFixturesBooked": "56",
     "totalFixturesPlayed": ""
   },
   "portalFeatures": "",
