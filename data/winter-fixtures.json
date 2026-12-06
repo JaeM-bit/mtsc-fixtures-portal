@@ -1,5 +1,5 @@
 {
-  "uploadedAt": "2026-12-05T19:14:35+00:00",
+  "uploadedAt": "2026-12-06T17:55:40+00:00",
   "rows": [
     {
       "date": "2026-10-03",
@@ -278,7 +278,7 @@
       "team": "Milford MXD3",
       "opponent": "Wimborne MXD1",
       "venue": "H",
-      "status": "Booked"
+      "status": "Played"
     },
     {
       "date": "2026-12-10",
@@ -804,7 +804,7 @@
       "month": "December",
       "originalPlanned": 13,
       "count": 11,
-      "played": 2,
+      "played": 3,
       "rescheduled": 2
     },
     {
@@ -832,14 +832,14 @@
   "monthlyPlayed": [
     14,
     13,
-    2,
+    3,
     0,
     0,
     0
   ],
   "reportSummary": {
-    "totalMatchesPlayed": "30",
-    "totalWins": "18",
+    "totalMatchesPlayed": "31",
+    "totalWins": "19",
     "teamProgress": [
       {
         "team": "Milford L1",
@@ -883,8 +883,8 @@
       },
       {
         "team": "Milford MXD3",
-        "played": 2,
-        "remaining": 5
+        "played": 3,
+        "remaining": 4
       },
       {
         "team": "Milford MXD4",
@@ -946,7 +946,7 @@
     ],
     "totalFixtures": "87",
     "totalFixturesRescheduled": "11",
-    "totalFixturesBooked": "56",
+    "totalFixturesBooked": "55",
     "totalFixturesPlayed": ""
   },
   "portalFeatures": "",
