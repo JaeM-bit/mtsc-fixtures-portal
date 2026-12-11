@@ -1,5 +1,5 @@
 {
-  "uploadedAt": "2026-12-08T19:24:33+00:00",
+  "uploadedAt": "2026-12-11T13:51:10+00:00",
   "rows": [
     {
       "date": "2026-10-03",
@@ -767,13 +767,13 @@
       "status": "Booked"
     },
     {
-      "date": "",
-      "day": "",
-      "time": "",
+      "date": "2027-03-05",
+      "day": "Fri",
+      "time": "11:30",
       "team": "Milford L60",
       "opponent": "DL Poole L60",
       "venue": "H",
-      "status": "Offer"
+      "status": "Booked"
     },
     {
       "date": "",
@@ -824,7 +824,7 @@
     {
       "month": "March",
       "originalPlanned": 6,
-      "count": 9,
+      "count": 10,
       "played": 0,
       "rescheduled": 0
     }
@@ -946,7 +946,7 @@
     ],
     "totalFixtures": "87",
     "totalFixturesRescheduled": "11",
-    "totalFixturesBooked": "54",
+    "totalFixturesBooked": "55",
     "totalFixturesPlayed": ""
   },
   "portalFeatures": "",
@@ -1015,7 +1015,7 @@
         "0",
         "1",
         "1",
-        "0"
+        "1"
       ],
       [
         "MXD1",
@@ -1096,7 +1096,7 @@
         "11",
         "18",
         "20",
-        "9"
+        "10"
       ]
     ]
   }
