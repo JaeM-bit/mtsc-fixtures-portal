@@ -1,5 +1,5 @@
 {
-  "uploadedAt": "2026-12-12T13:29:43+00:00",
+  "uploadedAt": "2026-12-13T17:45:35+00:00",
   "rows": [
     {
       "date": "2026-10-03",
@@ -305,7 +305,7 @@
       "team": "DL Poole M2",
       "opponent": "Milford M2",
       "venue": "A",
-      "status": "Booked"
+      "status": "Played"
     },
     {
       "date": "2026-12-13",
@@ -314,7 +314,7 @@
       "team": "Milford MXD1",
       "opponent": "Dorchester MXD1",
       "venue": "H",
-      "status": "Booked"
+      "status": "Played"
     },
     {
       "date": "2026-12-17",
@@ -804,7 +804,7 @@
       "month": "December",
       "originalPlanned": 13,
       "count": 11,
-      "played": 5,
+      "played": 7,
       "rescheduled": 2
     },
     {
@@ -832,13 +832,13 @@
   "monthlyPlayed": [
     14,
     13,
-    5,
+    7,
     0,
     0,
     0
   ],
   "reportSummary": {
-    "totalMatchesPlayed": "33",
+    "totalMatchesPlayed": "35",
     "totalWins": "20",
     "teamProgress": [
       {
@@ -873,8 +873,8 @@
       },
       {
         "team": "Milford MXD1",
-        "played": 0,
-        "remaining": 7
+        "played": 1,
+        "remaining": 6
       },
       {
         "team": "Milford MXD2",
@@ -898,8 +898,8 @@
       },
       {
         "team": "Milford M2",
-        "played": 1,
-        "remaining": 6
+        "played": 2,
+        "remaining": 5
       },
       {
         "team": "Milford M3",
@@ -946,7 +946,7 @@
     ],
     "totalFixtures": "87",
     "totalFixturesRescheduled": "11",
-    "totalFixturesBooked": "54",
+    "totalFixturesBooked": "52",
     "totalFixturesPlayed": ""
   },
   "portalFeatures": "",
