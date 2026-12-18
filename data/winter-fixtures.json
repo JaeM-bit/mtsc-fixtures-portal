@@ -1,5 +1,5 @@
 {
-  "uploadedAt": "2026-12-13T17:45:35+00:00",
+  "uploadedAt": "2026-12-18T23:07:56+00:00",
   "rows": [
     {
       "date": "2026-10-03",
@@ -296,7 +296,7 @@
       "team": "Milford L2",
       "opponent": "Hale Gardens L1",
       "venue": "H",
-      "status": "Booked"
+      "status": "Played"
     },
     {
       "date": "2026-12-13",
@@ -804,7 +804,7 @@
       "month": "December",
       "originalPlanned": 13,
       "count": 11,
-      "played": 7,
+      "played": 8,
       "rescheduled": 2
     },
     {
@@ -832,14 +832,14 @@
   "monthlyPlayed": [
     14,
     13,
-    7,
+    8,
     0,
     0,
     0
   ],
   "reportSummary": {
-    "totalMatchesPlayed": "35",
-    "totalWins": "20",
+    "totalMatchesPlayed": "36",
+    "totalWins": "21",
     "teamProgress": [
       {
         "team": "Milford L1",
@@ -848,8 +848,8 @@
       },
       {
         "team": "Milford L2",
-        "played": 4,
-        "remaining": 3
+        "played": 5,
+        "remaining": 2
       },
       {
         "team": "Milford L3",
@@ -939,14 +939,14 @@
         "percentValue": 0.5714285714285714
       },
       {
-        "team": "Milford L4",
-        "avgValue": 2.0,
-        "percentValue": 0.5
+        "team": "Milford L2",
+        "avgValue": 2.6,
+        "percentValue": 0.7142857142857143
       }
     ],
     "totalFixtures": "87",
     "totalFixturesRescheduled": "11",
-    "totalFixturesBooked": "52",
+    "totalFixturesBooked": "51",
     "totalFixturesPlayed": ""
   },
   "portalFeatures": "",
