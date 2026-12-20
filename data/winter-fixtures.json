@@ -1,5 +1,5 @@
 {
-  "uploadedAt": "2026-12-18T23:07:56+00:00",
+  "uploadedAt": "2026-12-20T10:04:05+00:00",
   "rows": [
     {
       "date": "2026-10-03",
@@ -323,7 +323,7 @@
       "team": "Milford MXD2",
       "opponent": "St Leonards MXD1",
       "venue": "H",
-      "status": "Booked"
+      "status": "Played"
     },
     {
       "date": "2026-12-19",
@@ -804,7 +804,7 @@
       "month": "December",
       "originalPlanned": 13,
       "count": 11,
-      "played": 8,
+      "played": 9,
       "rescheduled": 2
     },
     {
@@ -832,13 +832,13 @@
   "monthlyPlayed": [
     14,
     13,
-    8,
+    9,
     0,
     0,
     0
   ],
   "reportSummary": {
-    "totalMatchesPlayed": "36",
+    "totalMatchesPlayed": "37",
     "totalWins": "21",
     "teamProgress": [
       {
@@ -878,8 +878,8 @@
       },
       {
         "team": "Milford MXD2",
-        "played": 4,
-        "remaining": 3
+        "played": 5,
+        "remaining": 2
       },
       {
         "team": "Milford MXD3",
@@ -934,19 +934,19 @@
         "percentValue": 0.2857142857142857
       },
       {
-        "team": "Milford MXD2",
-        "avgValue": 3.0,
-        "percentValue": 0.5714285714285714
-      },
-      {
         "team": "Milford L2",
         "avgValue": 2.6,
         "percentValue": 0.7142857142857143
+      },
+      {
+        "team": "Milford L4",
+        "avgValue": 2.0,
+        "percentValue": 0.5
       }
     ],
     "totalFixtures": "87",
     "totalFixturesRescheduled": "11",
-    "totalFixturesBooked": "51",
+    "totalFixturesBooked": "50",
     "totalFixturesPlayed": ""
   },
   "portalFeatures": "",
